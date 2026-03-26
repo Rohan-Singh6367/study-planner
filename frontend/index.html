@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 Smart Study Planner</h1>
+
+<!-- LOGIN SECTION -->
+<div id="auth">
+    <h2>Login / Signup</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="signup()">Signup</button>
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- APP SECTION -->
+<div id="app" style="display:none;">
+    <h2>Welcome 👋</h2>
+
+    <input type="text" id="task" placeholder="Enter task">
+    <input type="number" id="hours" placeholder="Hours">
+
+    <button onclick="addTask()">Add Task</button>
+    <button onclick="getTasks()">Show Tasks</button>
+    <button onclick="getAdvice()">Get AI Schedule</button>
+    <button onclick="getProgress()">Show Progress</button>
+
+    <ul id="taskList"></ul>
+    <div id="advice"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
